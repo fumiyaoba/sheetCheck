@@ -1,0 +1,4 @@
+# Libraries provided via Lambda Layer:
+# requests, feedparser
+
+pytest
